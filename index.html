@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darshan Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/26301264c6.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <div class="loader-logo">
+          <span>D</span>
+        </div>
+        <div class="loader-text">
+          <span class="loading-dot"></span>
+          <span class="loading-dot"></span>
+          <span class="loading-dot"></span>
+        </div>
+      </div>
+    </div>
+    
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="Images/logo.png" class="logo" />
+          <ul id="sidemenu">
+            <li>
+              <a href="#header">Home</a>
+            </li>
+            <li>
+              <a href="#about">About</a>
+            </li>
+            <li>
+              <a href="#skills">Skills</a>
+            </li>
+            <li>
+              <a href="#portfolio">Projects</a>
+            </li>
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+            <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+          <p>Backend Developer</p>
+          <h1>Hi, I'm <span class="typing-text">Darshan</span></h1>
+          <p class="tagline">Java • Spring Boot • AWS</p>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+      
+      <!-- Animated Background Particles -->
+      <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+      </div>
+    </div>
+    <!-- -------------------------about---------------------- -->
+    <div id="about" class="animate-on-scroll">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="Images/user.png" alt="" style="width: 350px; height: auto;" />
+          </div>
+
+          <div class="about-col-2">
+            <h1 class="subtitle">About Me</h1>
+            <p>
+              Backend developer specializing in Java, Spring Boot, and cloud deployment. 
+              I build scalable APIs and clean architecture solutions.
+            </p>
+            
+            <div class="key-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-code"></i>
+                <span>Java & Spring Boot Expert</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-cloud"></i>
+                <span>AWS Cloud Ready</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-database"></i>
+                <span>SQL & Database Design</span>
+              </div>
+            </div>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Backend Technologies</span><br />
+                  Java, Spring Boot, SQL, REST APIs
+                </li>
+                <li>
+                  <span>Cloud & DevOps</span><br />
+                  AWS, Deployment, Performance Optimization
+                </li>
+                <li>
+                  <span>Frontend Basics</span><br />
+                  HTML, CSS, JavaScript, React
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>Freelance Developer</span><br />
+                  Backend fixes & deployment support on Upwork/Fiverr
+                </li>
+                <li>
+                  <span>Pentagon Space Trainee</span><br />
+                  Java & Spring Boot training with real projects
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>B.E. in Information Science</span><br />
+                  Vivekananda Institute of Technology, Bengaluru<br />
+                  2021-2025
+                </li>
+                <li>
+                  <span>Certifications</span><br />
+                  JavaScript (Udemy)<br />
+                  AWS Cloud Practitioner (In Progress)
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-----------------Services------------------>
+    <div id="services" class="animate-on-scroll">
+      <div class="container">
+        <h1 class="sub-title">What I Do</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-brands fa-java"></i>
+            <h2>Backend Development</h2>
+            <p>
+              Building scalable APIs with Java, Spring Boot, and SQL. 
+              Clean architecture and performance optimization.
+            </p>
+          </div>
+          <div>
+            <i class="fa-solid fa-cloud"></i>
+            <h2>Cloud Deployment</h2>
+            <p>
+              AWS deployment and cloud architecture setup. 
+              Making applications production-ready.
+            </p>
+          </div>
+          <div>
+            <i class="fa-solid fa-wrench"></i>
+            <h2>Freelance Support</h2>
+            <p>
+              Backend troubleshooting and fixes for clients. 
+              Available on Upwork and Fiverr.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-------------------------portfolio--------------------- -->
+    <div id="portfolio" class="animate-on-scroll">
+      <div id="container">
+        <h1 class="sub-title">Projects</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="Images/project-img1.png" alt="" />
+            <div class="layer">
+              <h3>PetHub</h3>
+              <p>
+                J2EE e-commerce platform for pets and supplies. 
+                Built with Servlets, JSP, and JDBC.
+              </p>
+              <a href="#"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="Images/project-img2.png" alt="" />
+            <div class="layer">
+              <h3>Cattle Disease Prediction</h3>
+              <p>
+                ML-based web app for predicting cattle diseases 
+                from symptoms using veterinary datasets.
+              </p>
+              <a href="#"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+      </div>
+    </div>
+
+    <!--------------------contact-------------------->
+
+    <div id="contact" class="animate-on-scroll">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="subtitle">Let's Connect</h1>
+            <p>
+              <i class="fa-solid fa-square-envelope"></i>
+              <a href="mailto:darshanprabhakar66@gmail.com" style="color: #ababab; text-decoration: none;"
+                >darshanprabhakar66@gmail.com</a>
+            </p>
+            <p>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+919902215280" style="color:#ababab; text-decoration: none;">+91 9902215280</a>
+            </p>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/h-darshan/" target="_blank"
+                ><i class="fa-brands fa-linkedin-in"></i></a
+              >
+              <a href="https://github.com/Darshan-git00" target="_blank"
+                > <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <a
+              href="Images/Darshan_updated_Resume.pdf"
+              download
+              class="btn btn2"
+              >Download CV</a
+            >
+          </div>
+          <div class="contact-right">
+            <form name="'submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="text"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Send Message</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p><p>&copy; 2025 H Darshan. All rights reserved <i class="fa-regular fa-heart"></i>.</p></p>
+      </div>
+    </div>
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+
+      function openmenu(){
+        sidemenu.style.right = "0";
+      }
+      function closemenu(){
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+    
+    <!-- Scroll Animation Script -->
+    <script>
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animated');
+          }
+        });
+      }, observerOptions);
+
+      document.addEventListener('DOMContentLoaded', function() {
+        const animatedElements = document.querySelectorAll('.animate-on-scroll');
+        animatedElements.forEach(el => observer.observe(el));
+        
+        // Loading screen functionality
+        const loader = document.getElementById('loader');
+        const body = document.body;
+        
+        // Add loading class to body
+        body.classList.add('loading');
+        
+        // Hide loader after page loads
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            loader.classList.add('fade-out');
+            body.classList.remove('loading');
+            
+            // Remove loader from DOM after fade out
+            setTimeout(function() {
+              loader.style.display = 'none';
+            }, 500);
+          }, 1500); // Show loader for 1.5 seconds
+        });
+      });
+    </script>
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyZwMXBcJYYTU7kZ9go7eqChPAIAJ0uMfawFlHv-r-AQwImNT1S7Ro10GBpYJS2bdXnvQ/exec';
+  const form = document.forms['submit-to-google-sheet'];
+  const msg=document.getElementById("msg");
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => msg.innerHTML = "Message sent Successfully")
+      setTimeout(function(){
+        msg.innerHTML = ""
+      },5000)
+      form.reset()
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+  </body>
+</html>
